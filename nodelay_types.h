@@ -147,7 +147,7 @@ inline constexpr char kLogNewline = '\n'; // 0xc03fb
 // Timing constants
 // ---------------------------------------------------------------------------
 inline constexpr uint64_t kChallengeWindowMs = 0xafc8;    // 45000 ms lease window
-inline constexpr uint64_t kMaxLeaseMs        = 0x5c4900;  // 6_000_000 ms (100 min)
+inline constexpr uint64_t kMaxLeaseMs        = 0x5c4900;  // 6_000_000 ms (180 min)
 inline constexpr uint64_t kMinLeaseMs        = 0x2c;      // 44 ms floor
 inline constexpr uint64_t kRetrySleepMs      = 5000;      // JVM poll interval
 inline constexpr size_t   kChallengeBytes    = 0x10;      // 16 random bytes
